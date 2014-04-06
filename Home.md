@@ -6,7 +6,7 @@ The English pages are currently in an active stage of development. If you are in
 
 [Quick Start Guide](Quick-Start-Guide)
 
-[Video Tutorial](Video-Tutorial)
+[Video Tutorial](http://vimeo.com/12524529)
 
 [Tips for Scanning](Tips-for-Scanning)
 
