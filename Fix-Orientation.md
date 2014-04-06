@@ -25,12 +25,16 @@ The first two options in the list do not require explanation. “This page and t
 
 [Back to the user manual](User Manual)
 
-[[Split Pages|Go to the next stage]] 
+[Go to the next stage](Split Pages)
 
 ## Links to all other stages:
 
-[[Split Pages]]<br>
-[[Deskew]] (correcting tilted pages) <br>
-[[Select Content]]<br>
-[[Page Layout]]<br>
-[[Output]]<br>
+[Fix Orientation](Fix Orientation)
+
+[Split Pages](Split Pages)
+
+[Deskew](Deskew) (correcting tilted pages)
+
+[Select Content](Select Content)
+
+[Page Layout](Page Layout)
