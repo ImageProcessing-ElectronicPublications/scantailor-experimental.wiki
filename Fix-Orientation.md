@@ -29,7 +29,7 @@ The first two options in the list do not require explanation. “This page and t
 
 ## Links to all other stages:
 
-[Fix Orientation](Fix Orientation)
+[Fix Orientation](Fix-Orientation)
 
 [Split Pages](Split Pages)
 
