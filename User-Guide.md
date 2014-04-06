@@ -92,12 +92,12 @@ The rest of the main window:
 
 ### File menu
 
-                    |
---------------------|-------
+                    |        |
+--------------------|--------|
 New Project ...     | Ctrl+N |
 Open Project ...    | Ctrl+O |
 Save Project        | Ctrl+S |
-Save Project As ... | |
+Save Project As ... |        |
 Close Project       | Ctrl+W |
 Quit                | Ctrl+Q |
 
