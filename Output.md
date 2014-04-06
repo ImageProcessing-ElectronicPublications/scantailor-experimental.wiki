@@ -2,7 +2,7 @@
 
 At this stage the output files are created from the images and written to the disk. The resultant images also appear in the central window of the program.
 
-![](https://raw.github.com/wiki/Nerdwin15/imageInWiki/smiley.png)
+![](https://raw.github.com/wiki/ncraun/scantailor/images/Output_main_tab.png)
 
 
 Unlike the other stages, the "Output" stage becomes available only after all page pass the stages of "Select Content" and "Page Layout". This is because the size of pages in the output depend on each other. Say if it found a big page, then all the other fields are increasing (more is described in the documentation on the Page Layout stage). Therefore it is important to know the final size of pages, and it can only be done through the stages of "Select Content" and "Page Layout". Why stage is the "Select Content" stage necessary? Because all options under "Page Layout" are set manually, or default values are taken.
