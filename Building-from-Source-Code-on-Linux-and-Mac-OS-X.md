@@ -9,6 +9,7 @@ All requisites should be available for your distribution. The most important are
 * Several more developer packages:
 
 These are the package names on Debian and Ubuntu, find the similar ones for your distribution.
+
 Package    | Version  | Possible Package Names
 -----------|----------|-----------------------
 libjpeg    | any      | libjpeg62-dev
