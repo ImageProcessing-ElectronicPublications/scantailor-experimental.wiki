@@ -17,7 +17,8 @@ zlib       | any      | zlib1g-dev
 libpng     | any      | libpng12-dev
 libtiff    | any      | libtiff4-dev
 libboost   | >= 1.35  | libboost1.40-all-dev
-libxrender | any      | libxrender-dev libXrender-devel
+libxrender | any      | libxrender-dev 
+                        libXrender-devel
 
 
 ### Configuration
