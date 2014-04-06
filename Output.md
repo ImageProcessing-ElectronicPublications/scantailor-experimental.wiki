@@ -56,8 +56,8 @@ Output is in TIFF format. Black and White modes uses G4Fax compression; other mo
 
 ### Links to all other stages:
 
-[[Fix Orientation]]<br>
-[[Split Pages]]<br>
-[[Deskew]] (correcting tilted pages) <br>
-[[Select Content]]<br>
-[[Page Layout]]<br>
+[Fix Orientation]
+[Split Pages]
+[Deskew] (correcting tilted pages)
+[Select Content]
+[Page Layout]
