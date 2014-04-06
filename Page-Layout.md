@@ -10,7 +10,7 @@ Soft margin - is that between the solid and the dotted line. These margins are a
 
 This is one big page causing the soft margins in all the other pages, if only for not leveling them off.
 
-![](https://github.com/wiki/ncraun/scantailor/wiki/images/Margins_alignment-en.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Margins_alignment-en.png)
 
 Optional alignment is precisely defined, add a soft margin, and if you add, then with any of the parts.
 
