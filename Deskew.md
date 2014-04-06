@@ -13,9 +13,10 @@ Here's what a panel of options looks like:
 You can also explicitly specify the rotation angle in degrees. Positive angles will rotate the image clockwise, negative counter-clockwise. For fine adjustment of the angle it may be convenient to click the mouse on the text portion of the input field corner, then move the mouse wheel to fix it.
 
 [Back to the user manual](User-Guide)
+
 [Go to the next stage](Select-Content)
 
-== Links to all other stages: ==
+## Links to all other stages:
 
 [Fix Orientation](Fix-Orientation)
 
