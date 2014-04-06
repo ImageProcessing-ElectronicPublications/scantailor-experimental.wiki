@@ -2,8 +2,8 @@ You are currently at Scan Tailor project's Wiki. A Wiki is a content management 
 
 The English pages are currently in an active stage of development. If you are interested, you are welcome to add such content. You need to be logged in as Github user to do that. You can also contact me about working on these pages.
 
-User Guide
-Quick Start Guide
-Video tutorial
-Tips for scanning
-Building from source code on Linux and Mac OS X
+[User Guide](User-Guide)
+[Quick Start Guide](Quick-Start-Guide)
+[Video tutorial](Video-Tutorial)
+[Tips for scanning](Tips-for-Scanning)
+[Building from source code on Linux and Mac OS X](Building-from-source-code-on-Linux-and-Mac-OS-X)
