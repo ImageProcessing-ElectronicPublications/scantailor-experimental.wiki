@@ -6,8 +6,8 @@ The English pages are currently in an active stage of development. If you are in
 
 [Quick Start Guide](Quick-Start-Guide)
 
-[Video tutorial](Video-Tutorial)
+[Video Tutorial](Video-Tutorial)
 
-[Tips for scanning](Tips-for-Scanning)
+[Tips for Scanning](Tips-for-Scanning)
 
-[Building from source code on Linux and Mac OS X](Building-from-source-code-on-Linux-and-Mac-OS-X)
+[Building from Source Code on Linux and Mac OS X](Building-from-Source-Code-on-Linux-and-Mac-OS-X)
