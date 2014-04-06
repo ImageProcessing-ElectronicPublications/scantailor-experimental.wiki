@@ -18,7 +18,7 @@ If your distribution does not have Scan Tailor in its repositories (and the only
 
 Once launched, the main program window looks like this:
 
-<img src="https://raw.github.com/wiki/ncraun/scantailor/images/First_start-en.png" width="800">
+<img src="https://github.com/ncraun/scantailor/wiki/images/First_start-en.png" width="800">
 
 In the central panel we see the items "New project ...", " Open Project ... "  and a list of recent projects, if any.
 
@@ -28,7 +28,7 @@ So, let's create our first project. First, we need the raw material - Scan Tailo
 
 Click on "New Project ..." - Opens dialog "Project Files".
 
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Begin_files-en.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Begin_files-en.png)
 
 "Input Directory" - the folder where the original scans are located.
 
@@ -42,7 +42,7 @@ The buttons ">>" and "<<" between "Files Not In Project" and "Files In Project" 
 
 Once you've selected the files to use in the project (supported files types are *.tif, *.tiff, *.png, *.jpg, *.jpeg), click OK. Usually at this stage the process of creating the project ends, but if project files with an unspecified or clearly incorrect DPI have been selected then a "Fix DPI" dialogue window will open.
 
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Fix_dpi-en.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Fix_dpi-en.png)
 
 To explain a little about DPI; DPI stands for "dots per inch" ("dots per inch) which defines the correspondence between the physical dimensions (inches, centimeters), and pixel size. Pixels are the points which make up digital images. For example in the screenshot above, we see two scans with the size of 2816 x 2112 pixels. If we knew the DPI of the scan, we could calculate their physical size. If for example, assume that their DPI was 300x300 (300 horizontal by 300 vertical), then the physical dimensions are:
 
@@ -58,11 +58,11 @@ The DPI settings which you specify are not written to the files - they are only 
 
 At the stages of processing "Correction orientation" and "Cutting pages" you have the ability to add / remove files from the project with the help of a pop-up menu, selected via a right click of the mouse in the preview window (the small thumbnails):
 
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Lenta_popup_menu-en.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Lenta_popup_menu-en.png)
 
 When you try to add a file with invalid DPI Scan Tailor will ask you to fix it:
 
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Change_dpi_one_file-en.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Change_dpi_one_file-en.png)
 
 Keep in mind that there is currently no way to change the DPI for a file in the already created project, or any way to add a group of files to an existing project. This feature is expected in future versions.
 
@@ -73,7 +73,7 @@ Processing of the scanned pages in Scan Tailor is like a factory conveyor. There
 
 Let's look at the main program window:
 
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Tailor_win.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Tailor_win.png)
 
 Top left we have a list of stages (1), and a preview window (4) it can thus be considered a pipeline. It is important to understand that as per a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. At any time you can return to one of the previous stages to see, and if necessary to correct, the operation that was done to the image at this point.
 
