@@ -92,14 +92,14 @@ The rest of the main window:
 
 ### File menu
 
-                    |        |
---------------------|--------|
-New Project ...     | Ctrl+N |
-Open Project ...    | Ctrl+O |
-Save Project        | Ctrl+S |
-Save Project As ... |        |
-Close Project       | Ctrl+W |
-Quit                | Ctrl+Q |
+    Menu Item       | Shortcut|
+--------------------|---------|
+New Project ...     | Ctrl+N  |
+Open Project ...    | Ctrl+O  |
+Save Project        | Ctrl+S  |
+Save Project As ... |         |
+Close Project       | Ctrl+W  |
+Quit                | Ctrl+Q  |
 
 These are mostly self-explanatory, except for the item "Close Project". This command closes the project, but not the whole program. The main window returns to the way it was immediately after starting the program. The shortcut keys are listed to the right of the item in the file menu. For example pressing and holding the control key and then s will save the project.
 
