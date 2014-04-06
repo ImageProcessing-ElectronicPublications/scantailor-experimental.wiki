@@ -1,4 +1,4 @@
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Content_main_tab.jpeg)
+![](https://github.com/ncraun/scantailor/wiki/images/Content_main_tab.jpeg)
 
 
 This stage determines the rectangular region with "useful" or useable content (shaded in color). Why do we need to define this area? Firstly in order to determine the page size to the output. The content will be added to the total margin area, and the outer limit of these margins affects the size of the output file. Secondly so that the final images don't show the line of fold or other debris from the edges. Strictly speaking whether the debris falls in the margin in the output stage depends on the mode. In most modes the margin is filled in white.
