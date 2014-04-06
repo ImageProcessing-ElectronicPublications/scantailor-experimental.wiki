@@ -26,4 +26,4 @@
 
 ## See also
 
-[Video-Tutorial](http://vimeo.com/12524529)
+[Video Tutorial](http://vimeo.com/12524529)
