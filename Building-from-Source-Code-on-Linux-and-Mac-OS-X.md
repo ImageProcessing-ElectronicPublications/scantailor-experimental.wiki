@@ -9,22 +9,14 @@ All requisites should be available for your distribution. The most important are
 * Several more developer packages:
 
 These are the package names on Debian and Ubuntu, find the similar ones for your distribution.
-{| class="wikitable" border="1"
-! Package !! Version !! Possible Package Names
-|-
-| libjpeg || any || libjpeg62-dev
-|- 
-| zlib || any || zlib1g-dev
-|-
-| libpng || any || libpng12-dev
-|-
-| libtiff || any || libtiff4-dev
-|-
-| libboost || >= 1.35 || libboost1.40-all-dev
-|-
-| libxrender || any || libxrender-dev
-libXrender-devel
-|}
+Package    | Version  | Possible Package Names
+-----------|----------|-----------------------
+libjpeg    | any      | libjpeg62-dev
+zlib       | any      | zlib1g-dev
+libpng     | any      | libpng12-dev
+libtiff    | any      | libtiff4-dev
+libboost   | >= 1.35  | libboost1.40-all-dev
+libxrender | any      | libxrender-dev libXrender-devel
 
 
 ### Configuration
