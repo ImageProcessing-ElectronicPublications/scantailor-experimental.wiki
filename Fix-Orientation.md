@@ -23,18 +23,18 @@ This makes it possible to turn not only this page (which is done automatically),
 The first two options in the list do not require explanation. “This page and the following ones” will apply the same operation that has been applied to the current page to each page after the current one. “Every other page” will apply rotation to either each even or to each odd page in accordance with whether the current page is even or odd. The last two options are activated only if two or more pages are selected from the preview pane. To use “Every other selected page” the selected pages must be continuous. To select continuous pages it's often more convenient to use Shift + click. 
 
 
-[Back to the user manual](User Manual)
+[Back to the user manual](User-Manual)
 
-[Go to the next stage](Split Pages)
+[Go to the next stage](Split-Pages)
 
 ## Links to all other stages:
 
 [Fix Orientation](Fix-Orientation)
 
-[Split Pages](Split Pages)
+[Split Pages](Split-Pages)
 
 [Deskew](Deskew) (correcting tilted pages)
 
-[Select Content](Select Content)
+[Select Content](Select-Content)
 
-[Page Layout](Page Layout)
+[Page Layout](Page-Layout)
