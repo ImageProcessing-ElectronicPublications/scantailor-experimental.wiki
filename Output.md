@@ -52,16 +52,16 @@ To do this, run batch processing through the menu. The files will be stored in t
 
 Output is in TIFF format. Black and White modes uses G4Fax compression; other modes use LZW compression. G4Fax, and LZW compress without loss of quality.
 
-[Back to the user manual](User Guide)
+[Back to the user manual](User-Guide)
 
 ### Links to all other stages:
 
-[Fix Orientation](Fix Orientation)
+[Fix Orientation](Fix-Orientation)
 
-[Split Pages](Split Pages)
+[Split Pages](Split-Pages)
 
 [Deskew](Deskew) (correcting tilted pages)
 
-[Select Content](Select Content)
+[Select Content](Select-Content)
 
-[Page Layout](Page Layout)
+[Page Layout](Page-Layout)
