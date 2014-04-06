@@ -92,6 +92,7 @@ The rest of the main window:
 
 ### File menu
 
+                |
 ----------------|-------
 New Project ... | Ctrl+N
 Open Project ... | Ctrl+O
