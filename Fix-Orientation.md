@@ -5,7 +5,7 @@ This is a manual stage because the program does not know how to determine the co
 Panel settings for this stage appears as follows: 
 
 
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Orient_param_tab-en.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Orient_param_tab-en.png)
 
 
 ## Rotate
@@ -17,7 +17,7 @@ Buttons with yellow arrows rotate scans 90 degrees in one direction or the other
 This makes it possible to turn not only this page (which is done automatically), but also others. This dialogue is opened by clicking on the "Apply to ..." button and it appears as follows: 
 
 
-![](https://raw.github.com/wiki/ncraun/scantailor/images/Orient-en.png)
+![](https://github.com/ncraun/scantailor/wiki/images/Orient-en.png)
 
 
 The first two options in the list do not require explanation. “This page and the following ones” will apply the same operation that has been applied to the current page to each page after the current one. “Every other page” will apply rotation to either each even or to each odd page in accordance with whether the current page is even or odd. The last two options are activated only if two or more pages are selected from the preview pane. To use “Every other selected page” the selected pages must be continuous. To select continuous pages it's often more convenient to use Shift + click. 
