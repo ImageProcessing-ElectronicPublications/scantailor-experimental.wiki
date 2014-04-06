@@ -1,6 +1,6 @@
-=Building on Linux=
+## Building on Linux
 
-==Prerequisites==
+### Prerequisites
 
 All requisites should be available for your distribution. The most important are:
 * The basic program build tools. On Ubuntu and Debian these are available in the meta-package build-essential.  On other distributions, you may need to install the GNU C++ compiler separately.  The package is going to have c++ or g++ in its name.  If you can't find the equivalent of build-essential meta-package for your distribution, be sure to install the "make" utility as well.
@@ -27,7 +27,7 @@ libXrender-devel
 |}
 
 
-==Configuration==
+### Configuration
 
 Open a console window and go to the directory that contains the scantailor sources.  From there, run the following (notice the dot at the end):
 <pre>cmake .</pre> 
@@ -42,7 +42,7 @@ There will be lots of messages from cmake ending with:
 * If you have a library and header files installed in a non-standard place then cmake will not find them. In that case you can run the interactive program '''ccmake''' which allows you to specify paths to libraries and header files.
 
 
-==Compilation and Installation==
+### Compilation and Installation
 
 <pre>
 make
@@ -50,12 +50,12 @@ sudo make install
 </pre>
 
 
-=Building on Mac OS X=
+## Building on Mac OS X
 
 Building on Mac OS X is very similar to building on Linux but the package names are different and the MacPorts packaging system needs to be installed in order to get the needed packages. Also the nonstandard location that MacPorts installs qmake to needs to be specified.
 
 
-==Prerequisites==
+### Prerequisites
 
 * Xcode. Install it either from your Mac OS X install media or better, go download the latest version from http://developer.apple.com/TOOLS/Xcode/
 * MacPorts. Choose and install the correct dmg version for your version of Mac OS X from http://www.macports.org/install.php, then open a Terminal window and run:
@@ -72,7 +72,7 @@ This installs:
 
 The rest of the needed packages are installed as dependencies of these.
 
-==Configuration==
+### Configuration
 Download the scantailor source code package and then upack the source by entering the following in the directory where the source package resides:
 <pre>tar xf scantailor-0.9.8.1.tar.gz</pre>
 Replace the file name above with the name of the version that you have downloaded. Typing the first few letters of the name and typing tab will autocomplete the filename for you.
@@ -90,7 +90,7 @@ There will be lots of messages from cmake ending with
 * If you have missing dependencies you will get an error message telling you what is missing. You can then search for the missing package and install it.
 * If you have a library and header files installed in a non-standard place then cmake will not find them. In that case you can specify them as above for qmake or run the interactive program '''ccmake''' which allows you to specify paths to libraries and header files.
 
-==Compilation and Installation==
+### Compilation and Installation
 
 <pre>
 make
