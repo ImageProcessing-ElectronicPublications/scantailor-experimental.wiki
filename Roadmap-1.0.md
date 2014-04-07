@@ -1,7 +1,7 @@
 The first main target should be a cleanup of existing code and issues, so we can target a v1.0.0 branch(http://semver.org/)
 
 ### Organising the repository
-- [x] identify useful enhanced features   
+- [ ] identify useful enhanced features   
 - [ ] merge enhanced features into master   
 - [ ] remove old/unused branches   
 - [ ] cleaner file/folder organisation
