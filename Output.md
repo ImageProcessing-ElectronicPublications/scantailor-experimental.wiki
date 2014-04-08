@@ -50,7 +50,7 @@ To do this, run batch processing through the menu. The files will be stored in t
 
 ### The format of output files
 
-Output is in TIFF format. Black and White modes uses G4Fax compression; other modes use LZW compression. G4Fax, and LZW compress without loss of quality.
+Output is in TIFF format. We're using [LZW](http://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Welch) to ensure lossless compressed images.
 
 [Back to the user manual](User-Guide)
 
