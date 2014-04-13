@@ -18,7 +18,7 @@ If your distribution does not have Scan Tailor in its repositories (and the only
 
 Once launched, the main program window looks like this:
 
-<img src="https://github.com/ncraun/scantailor/wiki/images/First_start-en.png" width="800">
+<img src="https://github.com/scantailor/scantailor/wiki/images/First_start-en.png" width="800">
 
 In the central panel we see the items "New project ...", " Open Project ... "  and a list of recent projects, if any.
 
