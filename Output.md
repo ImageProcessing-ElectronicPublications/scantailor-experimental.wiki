@@ -2,7 +2,7 @@
 
 At this stage the output files are created from the images and written to the disk. The resultant images also appear in the central window of the program.
 
-![](https://github.com/ncraun/scantailor/wiki/images/Output_main_tab.png)
+![](https://github.com/scantailor/scantailor/wiki/images/Output_main_tab.png)
 
 
 Unlike the other stages, the "Output" stage becomes available only after all page pass the stages of "Select Content" and "Page Layout". This is because the size of pages in the output depend on each other. Say if it found a big page, then all the other fields are increasing (more is described in the documentation on the Page Layout stage). Therefore it is important to know the final size of pages, and it can only be done through the stages of "Select Content" and "Page Layout". Why stage is the "Select Content" stage necessary? Because all options under "Page Layout" are set manually, or default values are taken.
@@ -10,13 +10,13 @@ Unlike the other stages, the "Output" stage becomes available only after all pag
 Configure the following:
 
 
-![](https://github.com/ncraun/scantailor/wiki/images/Output_param_dpi_tab-en.png)
+![](https://github.com/scantailor/scantailor/wiki/images/Output_param_dpi_tab-en.png)
 
 
 *Output Resolution (DPI)* - you can manually specify a resolution for the output files:
 
 
-![](https://github.com/ncraun/scantailor/wiki/images/Output_dpi_win-en.png)
+![](https://github.com/scantailor/scantailor/wiki/images/Output_dpi_win-en.png)
 
 
 Please note that although asymmetric DPI is currently supported (horizontal and vertical DPI is not equal), this may be withdrawn at some stage.
@@ -26,7 +26,7 @@ The default is 600 DPI. In some cases it is 300.
 *Mode* - Selects the output mode of the pages:
 
 
-![](https://github.com/ncraun/scantailor/wiki/images/Output_param_rezhim_tab-en.png)
+![](https://github.com/scantailor/scantailor/wiki/images/Output_param_rezhim_tab-en.png)
 
 
 **Black and White** mode hardly requires explanation but clearly there are no greytones available so this would not be suitable for any images and some drawings. There is an option to "despeckle", and to increase or decrease the line thickness (i.e. of the text). In general it is best to not despeckle if the image is reasonably clean as despeckling can result in the loss of some portions of text. This may be compensated for to a degree by increasing the line thickness but it's probably important to experiment on a few pages before applying to the entire project.
@@ -34,7 +34,7 @@ The default is 600 DPI. In some cases it is 300.
 The option **Color / Grayscale** has additional settings that are available:
 
 
-![](https://github.com/ncraun/scantailor/wiki/images/Output_param_rezhim_color_tab-en.png)
+![](https://github.com/scantailor/scantailor/wiki/images/Output_param_rezhim_color_tab-en.png)
 
 
 Margins can be filled with white or left as is. If the margins are filled in white, then the option to equalise lighting also becomes available. This option normalizes the background color, bringing it to white, and normalizes contrast, increasing it in the shaded areas.
