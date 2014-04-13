@@ -8,10 +8,12 @@ The first main target should be a cleanup of existing code and issues, so we can
 - ☐ document code(so we can generate [sphinx](http://sphinx-doc.org/) or some other docu)   
 - ☐ javadoc like file header comments(@copyright, @license)  
 - ☐ write some tests
+
 ### Documentation
 - ☐ document (new)features   
 - ☐ write some contribution guide   
 - ☐ define some standards (naming conventions, tests)
+
 ### Miscellaneous(not important at all)
 - ☑ implement some ircbot(@sakulstra)   
 - ☐ scrutinizer-ci(@sakulstra - c++ not yet supported)
