@@ -45,6 +45,8 @@ sudo make install
 
 ## Building on Mac OS X
 
+### MacPorts
+
 MacPorts has already scantailor as a [package](https://trac.macports.org/browser/trunk/dports/graphics/scantailor/Portfile)
 (Xcode prerequisites for MacPorts apply)
 <pre>
@@ -53,6 +55,14 @@ sudo port install scantailor
 </pre>
 
 Building on Mac OS X is very similar to building on Linux but the package names are different and the MacPorts packaging system needs to be installed in order to get the needed packages. Also the nonstandard location that MacPorts installs qmake to needs to be specified.
+
+### Homebrew
+
+Install via [Homebrew](http://brew.sh/):
+
+<pre>
+brew install scantailor
+</pre>
 
 ### Prerequisites
 
