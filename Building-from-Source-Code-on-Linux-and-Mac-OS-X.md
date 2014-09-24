@@ -8,11 +8,11 @@ All requisites should be available for your distribution. The most important are
 * Qt version 4.4.0 or higher. If you have KDE 4.1 or later installed then you will have the runtime libraries but you may have to install the header files and utilities. These are in the package libqt4-dev on Ubuntu and Debian.  Generally, developer packages have the -dev or -devel suffix.
 * Several more developer packages:
 
-These are the package names on Debian and Ubuntu, find the similar ones for your distribution.
+These are the package names on Debian and Ubuntu, find the similar ones for your distribution. For Fedora, use "-devel" instead of "-dev" as suffix and drop the version numbers.
 
 Package    | Version  | Possible Package Names
 -----------|----------|-----------------------
-libjpeg    | any      | libjpeg62-dev
+libjpeg    | any      | libjpeg62-dev <br/> Fedora: libjpeg-turbo-devel
 zlib       | any      | zlib1g-dev
 libpng     | any      | libpng12-dev
 libtiff    | any      | libtiff4-dev
