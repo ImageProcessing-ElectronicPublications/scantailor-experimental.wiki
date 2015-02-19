@@ -44,4 +44,20 @@ We need to identify which features in the enhanced, plus, featured, and possibly
 
 
 #### Featured
+- Delete_3_Red_Points
+- Manual_Dewarp_Auto_Switch
+- Blue_Dewarp_Line_Vert_Drag
+- Square_Picture_Zones
+- Ortho_Corner_Move_Square_Picture_Zones
+- Export_Subscans
+- Auto_Save_Project
+- Dont_Equalize_Illumination_Pic_Zones
+- Original_Foreground_Mixed
+- Picture_Shape
+- Picture_Shape_Bug
+- Quadro_Zoner
+- Marginal_Dewarping
+- Auto_Dewarping_Vert_Half_Correction
+
+
 #### qt5
