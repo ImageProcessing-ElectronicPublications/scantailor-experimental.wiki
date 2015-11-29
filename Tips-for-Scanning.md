@@ -4,7 +4,7 @@ To get a good result with Scan Tailor, and minimise errors in the automatic proc
 
 * Don’t scan at any lower resolution than 300 DPI, typically scan at 300 or 600 DPI.
 
-* Do not scan to JPEG – the format is lossy, and converting to other formats will not result in better quality. (Camera users will most likely need to use JPG mode but use the best resolution possible).
+* Do not scan to JPEG – the format is lossy, and converting to other formats will not result in better quality. (Camera users will most likely need to use JPG mode but use the best resolution and the best JPEG quality settings possible).
 
 * When scanning typically use TIFF format, but be careful as TIFF can be used for jpeg-compression algorithms.
 
