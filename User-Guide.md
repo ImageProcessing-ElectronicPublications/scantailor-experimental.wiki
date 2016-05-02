@@ -12,6 +12,10 @@ The program is developed for Windows, GNU / Linux, and other Unix-like systems s
 
 Versions for Windows come in the form of an installer. Install the program and run through the self-explanatory menu.
 
+[32-bit installer 0.9.11.1](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe)
+
+[64-bit installer 0.9.11.1](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe)
+
 ### For GNU / Linux and Mac OS X
 
 If your distribution does not have Scan Tailor in its repositories (and the only distribution I know of is Alt Linux), then you have to [build it from source](Building-from-Source-Code-on-Linux-and-Mac-OS-X). After assembly, you can run Scan Tailor via Alt + F2, using the command "scantailor" (without the quotes), or if you don't have a Gnome environment you can type the same command on the command line. On Mac OS X, it currently must be run from the terminal after building and installation.
