@@ -12,3 +12,4 @@
   5. [Margins](https://github.com/scantailor/scantailor/wiki/Page-Layout)
   6. [[Output]]
   - [Output Tabs A: Picture Zones](https://github.com/scantailor/scantailor/wiki/A.-Output-Tabs:-Picture-Zones)
+  - [Output Tabs B: Dewarping](https://github.com/scantailor/scantailor/wiki/B.-Output-Tabs:-Dewarping)
