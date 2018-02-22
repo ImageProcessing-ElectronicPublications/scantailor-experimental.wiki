@@ -27,7 +27,7 @@ There is also an edge tracer integrated into the dewarping algorithm. Where avai
 
 Picture zones are not taken into account for dewarping. So, this layout is one of the most hopeless cases for auto-improvement. No book edges, no long text lines, and each of them either starts, or ends with a picture: 
 
-![](https://b.radikal.ru/b02/1802/e0/6a1094a0687a.png)
+![](https://b.radikal.ru/b11/1802/20/c1cf500dff49.png)
 
 If the auto-detected grid was not set properly, user can adjust it manually. (To apply these changes, switch the dewarping mode to MANUAL.) First of all, notice the relation between the grid's vertical boundaries and the content zone's boundaries. Nothing will be added (1), or lost (2). (The output mode here is "Color/Grayscale" with "White margins".) So you can edit the left and right grid's edges carelessly. Content in the content's zone will not disappear: 
 
