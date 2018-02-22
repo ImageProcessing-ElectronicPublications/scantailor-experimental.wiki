@@ -13,3 +13,4 @@
   6. [[Output]]
   - [Output Tabs A: Picture Zones](https://github.com/scantailor/scantailor/wiki/A.-Output-Tabs:-Picture-Zones)
   - [Output Tabs B: Dewarping](https://github.com/scantailor/scantailor/wiki/B.-Output-Tabs:-Dewarping)
+  - [Output Tabs C: Despeckling & Fill zones](https://github.com/scantailor/scantailor/wiki/C.-Output-Tabs:-Despeckling-&-Fill-zones)
