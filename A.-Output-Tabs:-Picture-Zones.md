@@ -11,6 +11,7 @@ To create such a polygon click the left mouse button consequently on prospective
 
 When a zone is finally created, its vertices can be shifted. Drag them with mouse. To create a new vertex, just click on the edge of the zone. To delete a vertex, drag the vertex to be deleted over one of its two neighbors.
 When you click the right mouse button on the zone, a pop-up menu with the Properties and Delete items appears. Selecting "Delete" removes the entire zone. Selecting "Properties" opens window "Zone Properties":
+
 ![](https://d.radikal.ru/d38/1802/2e/a66f877858f6.png)
  
 "Subtract from all layers" performs binarization of this zone's content - makes this zone to be black and white - regardless of other zones (manual or automatic) overlapping this zone. "Add to auto layer" makes this zone to be in color after output. "Subtract from auto layer" performs binarization of this zone's content where it doesn"t covered with zones added to auto layer.
