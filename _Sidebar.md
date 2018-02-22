@@ -11,3 +11,4 @@
   4. [[Select Content]]
   5. [Margins](https://github.com/scantailor/scantailor/wiki/Page-Layout)
   6. [[Output]]
+  6.A [[Output Tabs: Picture Zones]] (https://github.com/scantailor/scantailor/wiki/A.-Output-Tabs:-Picture-Zones)
