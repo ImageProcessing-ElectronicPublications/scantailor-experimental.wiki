@@ -1,3 +1,5 @@
+## Despeckling
+
 On the Despeckling Tab you can see the results of cleaning up the image of dirty garbage (removing extra dots from the image). Despeckling can't be done in Color/Greyscale mode:
  
 ![](https://d.radikal.ru/d41/1802/63/51fa042e78c3.png)
@@ -11,6 +13,8 @@ Be careful, after changing the broom, you have to press the Output Tab, for the 
 The broom is not just a filter by size. The model is more complicated. There exist an upper limit on size, and larger objects will not be removed. Letters exceed this limit, but not the punctuation marks. Then likewise to celestial bodies: an object can hold another object if it is not too large or too far away. That object, in turn, can also hold other objects and so on. For each object ST checks, if there is any object-holder in the chain that has reached the upper limit in size.
 
 ![](https://a.radikal.ru/a24/1802/ec/02560f6696ff.png)
+
+## Fill Zones
 
 On the Fill Zones Tab you can manually select an area of a page. You can fill it with a color of your choice, using the same zone creation tool as picture zones. Usually we use Fill zones as eraser for large objects like stamps and inscriptions. It's also convenient to have the ability of making minor deletions within Scan Tailor, with no use of any other software:
  
