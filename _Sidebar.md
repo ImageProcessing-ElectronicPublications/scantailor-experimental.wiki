@@ -3,6 +3,7 @@
 - [[User Guide]]
   - [Installation](https://github.com/scantailor/scantailor/wiki/Building-from-Source-Code-on-Linux-and-Mac-OS-X)
   - [Quick Start](https://github.com/scantailor/scantailor/wiki/Quick-Start-Guide)
+  - [Quick Start NEW+OLD](https://github.com/scantailor/scantailor/wiki/Quick-Start-Guide-(NEW-&-OLD))
   - [[Tips for Scanning]]
 - Steps
   1. [[Fix Orientation]]
