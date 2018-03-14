@@ -21,7 +21,7 @@ It is convenient to search for incorrectly detected content areas rearranging pa
 
 [Split Pages](Split-Pages)
 
-[Deskew](Deskew) (correcting tilted pages)
+[Deskew](Deskew)
 
 [Select Content](Select-Content)
 
