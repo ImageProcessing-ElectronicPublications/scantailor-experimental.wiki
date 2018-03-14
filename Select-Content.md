@@ -5,6 +5,11 @@ This stage determines the rectangular region with "useful" or useable content (s
 
 If areas are identified incorrectly, you can tweak individual pages manually by setting the mouse pointer over the edge, clicking & dragging as needed. Occasionally Scan Tailor may find non-existent content or conversely not select content where it should.  In this case, you can manually create / delete a region by right-clicking on the image, and select the appropriate menu item.
 
+It is convenient to search for incorrectly detected content areas rearranging pages by width / height. Activate it with the drop-down list below the thumbnails panel:
+
+![](https://b.radikal.ru/b17/1803/7e/1cdf50813ebe.png)
+
+
 
 [Back to the user manual](User-Guide)
 
