@@ -1,18 +1,17 @@
 ![](https://github.com/scantailor/scantailor/wiki/images/Maket_main_tab.png)
 
-At this stage you may adjust the margins added to the content box. There are two types of margins - hard and soft. 
+At this stage you may adjust the margins added to the content area. There are two types of margins - hard and soft.
+Hard margin - is the space between the solid lines. This margins are set by user. You can move any solid line - external as well as internal, or set the margins size with their numerical values:
 
-Hard margin - is that between the solid lines. They are set by the user. You can either move over any solid line, be it an inner or outer edge, or set the margins through numerical values.
+![](https://b.radikal.ru/b05/1803/35/1cd1a3490cf6.png)
 
-![](https://github.com/scantailor/scantailor/wiki/images/Margins_numeric-en.png)
+Soft margin - is the space between the solid and the dotted lines. These margins are automatically added to bring the page size to the size of the other pages.  If you see a dotted line - this means that somewhere in the project there is a page with that width (content area +  hard margin) and possibly another one with that height. You can find these largest pages using the sorting of pages by width / height:
 
-Soft margin - is that between the solid and the dotted line. These margins are automatically added to bring the page size to the same size of other pages. If you see a dotted line - this means that somewhere in the project there is a page with that width (usable area of Hard + margin), and (possibly others) with that height. 
+![](https://d.radikal.ru/d08/1803/c0/5e857bba5949.png)
 
-This is one big page causing the soft margins in all the other pages, if only for not leveling them off.
+That is, one large page causes soft fields to appear on all other pages, unless the option "match size with other pages" is disabled for them. The alignment parameters just determine whether to add soft margins, and from which sides to add:
 
-![](https://github.com/scantailor/scantailor/wiki/images/Margins_alignment-en.png)
-
-Optional alignment is precisely defined, add a soft margin, and if you add, then with any of the parts.
+![](https://d.radikal.ru/d26/1803/b3/49691a9507ca.png)
 
 [Back to the user manual](User-Guide)
 
@@ -24,7 +23,7 @@ Optional alignment is precisely defined, add a soft margin, and if you add, then
 
 [Split Pages](Split-Pages)
 
-[Deskew](Deskew) (correcting tilted pages)
+[Deskew](Deskew)
 
 [Select Content](Select-Content)
 
