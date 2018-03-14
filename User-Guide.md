@@ -96,20 +96,34 @@ The rest of the main window:
 
 ### File menu
 
-    Menu Item       | Shortcut|
---------------------|---------|
-New Project ...     | Ctrl+N  |
-Open Project ...    | Ctrl+O  |
-Save Project        | Ctrl+S  |
-Save Project As ... |         |
-Close Project       | Ctrl+W  |
-Quit                | Ctrl+Q  |
+![](https://d.radikal.ru/d27/1803/93/ccfd7ff7f239.png)
 
-These are mostly self-explanatory, except for the item "Close Project". This command closes the project, but not the whole program. The main window returns to the way it was immediately after starting the program. The shortcut keys are listed to the right of the item in the file menu. For example pressing and holding the control key and then s will save the project.
+The program menu is obvious and does not require an explanation, perhaps with the exception of the "Close Project" item. This command closes the project, but not the whole program. The main window will be displayed in the form that was immediately after the start.
+Hot keys are displayed to the right of the menu commands. That is, pressing the key combination CTRL + S  will save the project.
 
-### Tools Menu:
 
-Debug mode is intended only for developers. After processing a single page, in the central area of the tabs will appear the intermediate results of processing.
+### Tools Menu
+
+![](https://d.radikal.ru/d21/1803/9c/21f781404482.png)
+
+The Fix DPI command calls the already discussed Fix DPI dialog
+
+The Relinking command allows you to reassign paths to images directory when copying a project from one computer to another (or moving it from one HDD to another one). If any folder is missed on the proposed path, then it is highlighted not in green, but in red. You can click on this red zone and choose a new path for the directory.
+
+![](https://b.radikal.ru/b11/1803/60/39ab1a9f9635.png)
+
+The Debug Mode command shows intermediate processing results on special tabs.  These tabs will be displayed at the top of the central area after processing of a page. This mode is intended for developers.
+
+![](https://a.radikal.ru/a39/1803/bf/e82c412ecb00.png)
+
+
+### Help menu
+From the Help menu, you can only call the "About" dialog, which contains information about the version of the program and its developers:
+![](https://b.radikal.ru/b33/1803/95/c07729ad9f3c.png)
+
+
+
+
 
 ## Processing stages
 
@@ -117,7 +131,7 @@ Debug mode is intended only for developers. After processing a single page, in t
 
 [Split Pages](Split-Pages)
 
-[Deskew](Deskew) (correcting tilted pages)
+[Deskew](Deskew) 
 
 [Select Content](Select-Content)
 
