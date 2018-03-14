@@ -5,6 +5,7 @@
   - [Quick Start](https://github.com/scantailor/scantailor/wiki/Quick-Start-Guide)
   - [Quick Start NEW+OLD](https://github.com/scantailor/scantailor/wiki/Quick-Start-Guide-(NEW-&-OLD))
   - [[Tips for Scanning]]
+  - [[FAQ]]
 - Steps
   1. [[Fix Orientation]]
   2. [[Split Pages]]
