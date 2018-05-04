@@ -3,7 +3,7 @@
 - [Video Tutorial](https://vimeo.com/12524529)
 - [[User Guide]]
   - [Installation](https://github.com/scantailor/scantailor/wiki/Building-from-Source-Code-on-Linux-and-Mac-OS-X)
-  - [Quick Start](https://github.com/scantailor/scantailor/wiki/Quick-Start-Guide)
+  - [Quick Start](https://github.com/scantailor/scantailor/wiki/Quick-Start)
   - [Workflow Description](https://github.com/scantailor/scantailor/wiki/Workflow-Description)
   - [[Tips for Scanning]]
   - [[FAQ]]
