@@ -4,7 +4,7 @@
 - [[User Guide]]
   - [Installation](https://github.com/scantailor/scantailor/wiki/Building-from-Source-Code-on-Linux-and-Mac-OS-X)
   - [Quick Start](https://github.com/scantailor/scantailor/wiki/Quick-Start-Guide)
-  - [Workflow Description](https://github.com/scantailor/scantailor/wiki/Quick-Start-Guide-(NEW-&-OLD))
+  - [Workflow Description](https://github.com/scantailor/scantailor/wiki/Workflow-Description)
   - [[Tips for Scanning]]
   - [[FAQ]]
 - Steps
