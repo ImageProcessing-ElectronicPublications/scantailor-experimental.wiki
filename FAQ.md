@@ -84,7 +84,7 @@ Changing DPI in the "Fix DPI" dialog you need to work on the "All Pages" tab rat
 
 ***
 
-### 8. Everything is OK with the DPI in my scans. Why ST asks me to fix it ?
+### 8. Everything is OK with the DPI in my scans. Why does ST ask me to fix it ?
 
 When ST declares that the image resolution (dpi) requires correction, it checks the following horizontally and vertically:
 1. The resolution is within [150-9999]. If dpi <150, then it is too small to get acceptable results. If dpi> 9999, then it is most likely wrong.
@@ -130,4 +130,19 @@ The CLI branch (Scan Tailor Command Line Interface) was actually included in the
 ### 12. How to build ST for Windows from the source files?
 
 There is a [README](https://github.com/scantailor/scantailor/blob/master/packaging/windows/readme.en.txt) file in the source archive. It is the required assembly instruction.
+
+***
+
+### 13. How does output TIFF type correlate with the input type ? Will the 16-bit TIFF sent to the ST produce better results or is it not necessary?
+
+Scan Tailor output TIFFs for B/W output mode are 1 bit, for Color/Grayscale mode - RGB or grayscale, depending on the original. It's either 8, 24 or even 32 bits if the original image had transparency. It never goes beyond 8 bit per channel though. In Mixed mode ST outputs grayscale or color images and doesn't output B/W ones, even for pages without any pictures. That's an implementation detail. It's always the same as "Color / Grayscale" mode, that is 8 bit Grayscale or 8+8+8 bit RGB or 8+8+8+8 bit RGBA.
+There is no benefit to export 16 bit images for input into Scan Tailor. As all internal processing is done in 8 bits per channel, the very first thing that's done to an input image is converting it to that format.
+
+***
+
+### 14. Is it possible to get separate output for the mask and background layers in ST instead of assigning the task of dividing them to the DJVU encoder?
+
+Separate output of picture images and text images in ST is not planned, although it is not difficult to organize, as this separation still occurs in a mixed mode. (_FOR REFERENCE: such export of separated text/pictures output exists in branch "Featured"._)  ST's Mixed output and in fact all other output modes follow a certain convention to make it easy to separate B/W content from pictures. The convention is to never use pure black and pure white colors in pictures. Pure colors are reserved for text areas only.  For 8bit grey images in picture areas color  0x00 is replaced with color 0x01  and color 0xFF with 0xFE. For both RGB32 and ARGB32 picture areas color 0x00000000 switches to 0xFF010101 and color 0x00FFFFFF to 0xFFFEFEFE. This behaviour makes it possible to detect those picture areas later and treat them differently, for example encoding them as a background layer in DjVu format. That's how such external utilities as _PDFMaker_ and _djvubind_ separate text and pictures, using ST output. 
+
+
 
