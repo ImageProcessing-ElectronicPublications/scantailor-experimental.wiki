@@ -43,10 +43,6 @@ Margins can be filled with white or left as is. If the margins are filled in whi
 
 Automatic image works well enough, but if the picture merges smoothly into the background the result may be unsatisfactory. In this case, you must create and configure the picture zone images. It is important to note that the creation of zones of images is possible only in mixed mode.
 
-## Display all files at once
-
-To do this, run batch processing through the menu. The files will be stored in the directory you chose when you created the project. Unfortunately, unlike other stages, already derived pages will be displayed again, even if nothing in them has changed. This feature will be removed in future versions. In the meantime, if necessary, tweak a few pages after the running of a batch, it is better not to run the entire batch processing again, rather adjust the few pages by hand. The process of withdrawal of the current page begins immediately at the transition to the stage of "withdrawal" or when moving to another page at this point.
-
 
 ### The format of output files
 
