@@ -48,7 +48,6 @@ Automatic image works well enough, but if the picture merges smoothly into the b
 
 Output is in TIFF format. We're using [LZW](http://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Welch) to ensure lossless compressed images.
 
-[Back to the user manual](User-Guide)
 
 ### Links to all other stages:
 
@@ -56,7 +55,7 @@ Output is in TIFF format. We're using [LZW](http://en.wikipedia.org/wiki/Lempel%
 
 [Split Pages](Split-Pages)
 
-[Deskew](Deskew) (correcting tilted pages)
+[Deskew](Deskew) 
 
 [Select Content](Select-Content)
 
