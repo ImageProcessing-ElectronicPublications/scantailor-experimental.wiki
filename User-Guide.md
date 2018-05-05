@@ -68,7 +68,13 @@ Let's look at the main program window:
 
 Top left we have a list of stages (1), and a preview tape (4) it can thus be considered a pipeline. It is important to understand that as on a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. At any time you can return to one of the previous stages to see and to correct the operation that was done to the image at that stage.
 
-The round button "Play" to the right of the name of each stage runs the batch processing, like starting the above described conveyor. Pressing the "Play" button causes pages, one by one, to pass through all stages of processing, including the current stage. "Pass through all stages of processing" - does not necessarily mean "processed". For example if the scan had already been cut, then when it gets to the stage of cutting again it will not be cut, unless you had changed something important such as its orientation. You may stop batch processing at any stage by using the large round "stop" button during the processing of the main work area (3).
+The round button "Play" to the right of the name of each stage runs the batch processing, like starting the above described conveyor. 
+![](https://d.radikal.ru/d05/1805/85/83e75b91d4ff.png)
+
+Pressing the "Play" button causes pages, one by one, to pass through all stages of processing, including the current stage. "Pass through all stages of processing" - does not necessarily mean "processed". For example if the scan had already been cut, then when it gets to the stage of cutting again it will not be cut, unless you had changed something important such as its orientation. You may stop batch processing at any stage by using the large round "stop" button during the processing of the main work area (3).
+
+![](https://a.radikal.ru/a17/1805/93/dd9306c68425.png)
+
 
 None of the stages, except the last stage, named "Output" actually record the resulting image to the disk. All stages except the last are purely analytical. 
 
