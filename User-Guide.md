@@ -66,7 +66,7 @@ Let's look at the main program window:
 
 ![](https://github.com/scantailor/scantailor/wiki/images/Tailor_win.png)
 
-Top left we have a list of stages (1), and a preview window (4) it can thus be considered a pipeline. It is important to understand that as per a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. At any time you can return to one of the previous stages to see, and if necessary to correct, the operation that was done to the image at this point.
+Top left we have a list of stages (1), and a preview tape (4) it can thus be considered a pipeline. It is important to understand that as on a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. At any time you can return to one of the previous stages to see and to correct the operation that was done to the image at that stage.
 
 The round button "Play" to the right of the name of each stage runs the batch processing, like starting the above described conveyor. Pressing the "Play" button causes pages, one by one, to pass through all stages of processing, including the current stage. "Pass through all stages of processing" - does not necessarily mean "processed". For example if the scan had already been cut, then when it gets to the stage of cutting again it will not be cut, unless you had changed something important such as its orientation. You may stop batch processing at any stage by using the large round "stop" button during the processing of the main work area (3).
 
@@ -77,7 +77,8 @@ The rest of the main window:
 (2) Options for the current processing stage.
 (3) Main working area that displays the current image, as well as tools for manipulating it, 
 (5) Tool tips - here you can see prompts for how to use the tool or item under the mouse pointer.
-(6) a button to "Keep the active page in the field of view." In the depressed condition this causes the program to maintain the active page in the preview window (4).
+(6) the button "Keep the active page in the field of view" being pressed causes the program to show the active page on the preview tape (4).
+
 
 ## Program menu
 
