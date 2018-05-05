@@ -66,7 +66,7 @@ Let's look at the main program window:
 
 ![](https://github.com/scantailor/scantailor/wiki/images/Tailor_win.png)
 
-Top left we have a list of stages (1), and a preview tape (4) it can thus be considered a pipeline. It is important to understand that as on a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. At any time you can return to one of the previous stages to see and to correct the operation that was done to the image at that stage.
+Top left we have a list of stages (1), and a preview tape (4) it can thus be considered a pipeline. It is important to understand that as on a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. For example, if you enter the "Select Content" stage immediately after launching the program, then the page you are working on will be (invisibly) processed in all the previous stages (that is, "Split Pages" and "Deskew"). At any time you can return to one of the previous stages to see and to correct the operation that was done to the image at that stage.
 
 The round button "Play" to the right of the name of each stage runs the batch processing, like starting the above described conveyor. 
 ![](https://d.radikal.ru/d05/1805/85/83e75b91d4ff.png)
