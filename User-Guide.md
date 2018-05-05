@@ -44,31 +44,18 @@ Click on "New Project ..." - Opens dialog "Project Files".
 
 The buttons ">>" and "<<" between "Files Not In Project" and "Files In Project" move files from one list to another. This will only move highlighted files. It is possible to highlight all the files via "Select All", or individually - via Ctrl + Click, or a range - through Shift + Click as per standard selection procedures.
 
-Once you've selected the files to use in the project (supported files types are *.tif, *.tiff, *.png, *.jpg, *.jpeg), click OK. Usually at this stage the process of creating the project ends, but if project files with an unspecified or clearly incorrect DPI have been selected then a "Fix DPI" dialogue window will open.
+Once you've selected the files to use in the project (supported files types are *.tif, *.tiff, *.png, *.jpg, *.jpeg), click OK. Usually at this stage the process of creating the project ends, but if project files with an unspecified or clearly incorrect DPI have been selected then a "Fix DPI" dialogue window will open. See FAQ to learn more about [the DPI concept](https://github.com/scantailor/scantailor/wiki/FAQ#7-i-dont-understand-the-dpi-concept-how-to-estimate-unknown-dpi-).
 
 ![](https://github.com/scantailor/scantailor/wiki/images/Fix_dpi-en.png)
 
-To explain a little about DPI; DPI stands for "dots per inch" ("dots per inch) which defines the correspondence between the physical dimensions (inches, centimeters), and pixel size. Pixels are the points which make up digital images. For example in the screenshot above, we see two scans with the size of 2816 x 2112 pixels. If we knew the DPI of the scan, we could calculate their physical size. If for example, assume that their DPI was 300x300 (300 horizontal by 300 vertical), then the physical dimensions are:
-
-(2816 / 300) x (in 2112 / 300) = 9,4 x 7 inches = 23,8 x 17,8 cm 
-
-In this case DPI is determined by the scan settings, and usually scanning software produces files of the correct DPI. However during further manipulation of the image this can easily get lost so it must be restored to normal for operation with Scan Tailor. The most common DPI's are 300 and 600. Horizontal and vertical components of the DPI are usually the same.
-
-For digital camera images you may need to measure the physical dimensions of the area of which the picture was taken then divide the number of pixels along that dimension of the image by the length in inches to obtain the DPI (dots or pixels per inch). Keep this in mind before you get rid of a book, though you can often look up a book's physical dimensions online. DPI numbers below 150 will generally not lead to satisfactory results.
-
-Consider again the dialogue window "Fix DPI". The tab "Need Fixing" lists only those files in which the DPI is not specified or is clearly wrong. In the tab "All Pages" (Not to be confused with the same drop-down list) lists all the files at all. They also can change the DPI. If we know that all the files in the project are 300 x 300 DPI, then one can go to set the DPI for all files. To do this, highlight the row that says "All pages" with the triangle/arrow next to it (not the tab that says All pages), select the correct DPI, and click apply. You can also specify the DPI for groups of files with the same pixel size, and also for individual files.  Files that have been fixed disappear from the tab "Need Fixing". When the tab is completely empty, click OK. Upon clicking OK, the process of creating the project will be completed.
-
-The DPI settings which you specify are not written to the files - they are only stored in the Scan Tailor project file.
+The tab "Need Fixing" lists only those files in which the DPI is not specified or is clearly wrong. In the tab "All Pages" (Not to be confused with the same drop-down list) lists all the files at all. They also can change the DPI. If we know that all the files in the project are 300 x 300 DPI, then one can go to set the DPI for all files. To do this, highlight the row that says "All pages" with the triangle/arrow next to it (not the tab that says All pages), select the correct DPI, and click apply. You can also specify the DPI for groups of files with the same pixel size, and also for individual files.  Files that have been fixed disappear from the tab "Need Fixing". When the tab is completely empty, click OK. Upon clicking OK, the process of creating the project will be completed.
 
 At the stages of processing "Correction orientation" and "Cutting pages" you have the ability to add / remove files from the project with the help of a pop-up menu, selected via a right click of the mouse in the preview window (the small thumbnails):
 
 ![](https://github.com/scantailor/scantailor/wiki/images/Lenta_popup_menu-en.png)
 
-When you try to add a file with invalid DPI Scan Tailor will ask you to fix it:
+When you try to add a file with invalid DPI Scan Tailor will call the Fix DPI dialog. If you want to change the DPI for a file in the already created project call Fix DPI via the programm menu. The DPI settings which you specify are not written to the files - they are only stored in the Scan Tailor project file.
 
-![](https://github.com/scantailor/scantailor/wiki/images/Change_dpi_one_file-en.png)
-
-Keep in mind that there is currently no way to change the DPI for a file in the already created project, or any way to add a group of files to an existing project. This feature is expected in future versions.
 
 ## The concept of processing scans in Scan Tailor
 
