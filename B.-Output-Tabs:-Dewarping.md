@@ -51,6 +51,7 @@ This control adjusts the distance from the camera to the page, but in normalized
 
 ![](https://a.radikal.ru/a10/1802/ab/0832002fbb9d.png)
 
+After the dewarping grid is set on the page (the distortion model is built), the output image will be transformed so that this grid becomes rectangular with straight and equidistant lines.
 
 **References:**
 1.   Cao H., Ding X., Liu C.,  "Rectifying the bound document image captured by the camera: A model based approach." Document Analysis and Recognition, 2003. Proceedings. Seventh International Conference on. IEEE, 2003  [[download](https://www.researchgate.net/profile/Changsong_Liu2/publication/4033421_Rectifying_the_bound_document_image_captured_by_the_camera_a_model_based_approach/links/56f160b508aed354e56fb56c/Rectifying-the-bound-document-image-captured-by-the-camera-a-model-based-approach.pdf)]
