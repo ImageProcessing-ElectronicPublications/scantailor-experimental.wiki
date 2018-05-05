@@ -35,13 +35,18 @@ We need to identify which features in the enhanced, plus, featured, and possibly
 - alignment: auto, manual, original
 - Tiff compression options (LZW, Deflate, Packbits, JPEG)
 - Picture Shape: Free / Rectangular
+- Start Batch Processing Dialog
+- Deviation patch
 
 
 #### Plus
 - Picture Shape: Free/Rectangle
 - Autosave
 - Default Project Settings
-
+- Binarization Threshold Range Value
+- Equalize Illumination checkbox in Mixed Mode
+- CCITT Groupe 4 Fax TIFF output
+- New sorting by number of cut lines
 
 #### Featured
 - Delete_3_Red_Points
