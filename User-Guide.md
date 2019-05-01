@@ -66,7 +66,15 @@ Let's look at the main program window:
 
 ![](https://github.com/scantailor/scantailor/wiki/images/Tailor_win.png)
 
-Top left we see a list of stages (1) and on the right - a preview tape (4), which can be considered a conveyor belt. It is important to understand that as on a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. For example, if you enter the "Select Content" stage immediately after launching the program, then the page you are working on will be (invisibly) processed in all the previous stages (that is, "Split Pages" and "Deskew"). At any time you can return to one of the previous stages to see and to correct the operation that was done to the image at that stage.
+(1) List of stages,
+(2) Options for the current processing stage,
+(3) Main working area that displays the current image, as well as tools for manipulating it, 
+(4) Preview tape,
+(5) Tool tips (here you can see prompts for how to use the tool or item under the mouse pointer),
+(6) Button "Keep the active page in the field of view" (being pressed this button causes the program to show the active page on the preview tape).
+
+
+The preview tape can be considered as a conveyor belt. It is important to understand that as on a regular assembly line if the product reached a certain stage, then all the previous stages must have been completed in strict sequence. For example, if you enter the "Select Content" stage immediately after launching the program, then the page you are working on will be (invisibly) processed in all the previous stages (that is, "Split Pages" and "Deskew"). At any time you can return to one of the previous stages to see and to correct the operation that was done to the image at that stage.
 
 The round button "Play" to the right of the name of each stage runs the batch processing, like starting the above described conveyor. 
 ![](https://d.radikal.ru/d05/1805/85/83e75b91d4ff.png)
@@ -77,13 +85,6 @@ Pressing the "Play" button causes pages, one by one, to pass through all stages 
 
 
 None of the stages, except the last stage, named "Output" actually record the resulting image to the disk. All stages except the last are purely analytical. 
-
-The rest of the main window:
-
-(2) Options for the current processing stage.
-(3) Main working area that displays the current image, as well as tools for manipulating it, 
-(5) Tool tips - here you can see prompts for how to use the tool or item under the mouse pointer.
-(6) the button "Keep the active page in the field of view" being pressed causes the program to show the active page on the preview tape (4).
 
 
 ## Program menu
