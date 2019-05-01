@@ -1,8 +1,8 @@
 At this stage it is possible to turn scans by multiples of 90 degrees. i.e., to correct sideways or upside-down scans. 
 
-This is a manual stage because the program does not know how to determine the correct orientation of scans - the user must do this. This also means that using batch processing at this stage is useless. Obviously it behooves the user to make sure all initial scans are of the same orientation, if possible; mixing orientation will make this stage less automatic and more time-consuming.
+This is a manual stage because the program does not know how to determine the correct orientation of scans - the user must do this. This also means that using batch processing at this stage is useless. (However, note that the images will be cached on the preview tape, which can be useful when using large source files.)
 
-Panel settings for this stage appears as follows: 
+Settings panel for this stage appears as follows: 
 
 
 ![](https://github.com/scantailor/scantailor/wiki/images/Orient_param_tab-en.png)
