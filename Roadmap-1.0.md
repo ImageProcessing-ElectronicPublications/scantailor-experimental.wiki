@@ -46,7 +46,6 @@ We need to identify which features in the enhanced, plus, featured, and possibly
 - Binarization Threshold Range Value
 - Equalize Illumination checkbox in Mixed Mode
 - CCITT Groupe 4 Fax TIFF output
-- New sorting by number of cut lines
 
 #### Featured
 - Delete_3_Red_Points
