@@ -18,7 +18,7 @@ Versions for Windows come in the form of an installer. Install the program and r
 
 ### For GNU / Linux and Mac OS X
 
-If your distribution does not have Scan Tailor in its repositories (and the only distribution I know of is Alt Linux), then you have to [build it from source](Building-from-Source-Code-on-Linux-and-Mac-OS-X). After assembly, you can run Scan Tailor via Alt + F2, using the command "scantailor" (without the quotes), or if you don't have a Gnome environment you can type the same command on the command line. On Mac OS X, it currently must be run from the terminal after building and installation.
+If your distribution does not have Scan Tailor in its repositories (and the only distributions I know of are Alt Linux and Debian), then you have to [build it from source](Building-from-Source-Code-on-Linux-and-Mac-OS-X). After assembly, you can run Scan Tailor via Alt + F2, using the command "scantailor" (without the quotes), or if you don't have a Gnome environment you can type the same command on the command line. On Mac OS X, it currently must be run from the terminal after building and installation.
 
 Once launched, the main program window looks like this:
 
