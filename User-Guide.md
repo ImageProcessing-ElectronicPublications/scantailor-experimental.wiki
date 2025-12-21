@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 ## About
 
 Scan Tailor is an interactive tool for post-processing of scanned pages. It gives the ability to cut or crop pages, compensate for skew angle, and add / delete content fields and margins, among others. You begin with raw scans, and end up with tiff's that are ready for printing or assembly in PDF or DjVu file.
@@ -12,27 +16,35 @@ The program is developed for Windows, GNU / Linux, and other Unix-like systems s
 
 Versions for Windows come in the form of an installer. Install the program and run through the self-explanatory menu.
 
-[32-bit installer 0.9.11.1](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe)
+[32-bit installer 1.2025.07.07](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/releases/download/1.2025.07.07/scantailor-experimental-1.2025.07.07-X86-32-install.exe)
 
-[64-bit installer 0.9.11.1](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe)
+[64-bit installer 1.2025.07.07](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/releases/download/1.2025.07.07/scantailor-experimental-1.2025.07.07-X86-64-install.exe)
+
+[ARM64 installer 1.2025.07.07](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/releases/download/1.2025.07.07/scantailor-experimental-1.2025.07.07-ARM64-Qt6-install.exe)
 
 ### For GNU / Linux and Mac OS X
 
-If your distribution does not have Scan Tailor in its repositories (and the only distributions I know of are Alt Linux and Debian), then you have to [build it from source](Building-from-Source-Code-on-Linux-and-Mac-OS-X). After assembly, you can run Scan Tailor via Alt + F2, using the command "scantailor" (without the quotes), or if you don't have a Gnome environment you can type the same command on the command line. On Mac OS X, it currently must be run from the terminal after building and installation.
+If you have flatpak installed you can install [this](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/releases/download/1.2025.07.07/scantailor-experimental.flatpak) flatpak file for version 1.2025.07.07 with command:
+
+```sh
+flatpak install scantailor-experimental.flatpak
+```
+
+If your distribution does not have Scan Tailor in its repositories (and the only distributions I know of are Alt Linux and Debian), then you have to [build it from source](../Building-from-Source-Code-on-Linux-and-Mac-OS-X). After assembly, you can run Scan Tailor via Alt + F2, using the command "scantailor" (without the quotes), or if you don't have a Gnome environment you can type the same command on the command line. On Mac OS X, it currently must be run from the terminal after building and installation.
 
 Once launched, the main program window looks like this:
 
-![](https://github.com/scantailor/scantailor/wiki/images/First_start-en.png)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/First_start-en.png)
 
 In the central panel we see the items "New project ...", " Open Project ... "  and a list of recent projects, if any.
 
 ## Create Project
 
-So, let's create our first project. First, we need the raw material - Scan Tailor requires the presence of at least one image file in the project. This source material can be scanned or photographed pages of a book or a magazine. Follow these [tips for scanning](Tips-for-Scanning) to get the best results.
+So, let's create our first project. First, we need the raw material - Scan Tailor requires the presence of at least one image file in the project. This source material can be scanned or photographed pages of a book or a magazine. Follow these [tips for scanning](../Tips-for-Scanning) to get the best results.
 
 Click on "New Project ..." - Opens dialog "Project Files".
 
-![](https://github.com/scantailor/scantailor/wiki/images/Begin_files-en.png)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Begin_files-en.png)
 
 "Input Directory" - the folder where the original scans are located.
 
@@ -44,15 +56,15 @@ Click on "New Project ..." - Opens dialog "Project Files".
 
 The buttons ">>" and "<<" between "Files Not In Project" and "Files In Project" move files from one list to another. This will only move highlighted files. It is possible to highlight all the files via "Select All", or individually - via Ctrl + Click, or a range - through Shift + Click as per standard selection procedures.
 
-Once you've selected the files to use in the project (supported files types are *.tif, *.tiff, *.png, *.jpg, *.jpeg), click OK. Usually at this stage the process of creating the project ends, but if project files with an unspecified or clearly incorrect DPI have been selected then a "Fix DPI" dialogue window will open. See FAQ to learn more about [the DPI concept](https://github.com/scantailor/scantailor/wiki/FAQ#7-i-dont-understand-the-dpi-concept-how-to-estimate-unknown-dpi-).
+Once you've selected the files to use in the project (supported files types are *.tif, *.tiff, *.png, *.jpg, *.jpeg), click OK. Usually at this stage the process of creating the project ends, but if project files with an unspecified or clearly incorrect DPI have been selected then a "Fix DPI" dialogue window will open. See FAQ to learn more about [the DPI concept](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/FAQ#7-i-dont-understand-the-dpi-concept-how-to-estimate-unknown-dpi-).
 
-![](https://github.com/scantailor/scantailor/wiki/images/Fix_dpi-en.png)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Fix_dpi-en.png)
 
 The tab "Need Fixing" lists only those files in which the DPI is not specified or is clearly wrong. In the tab "All Pages" (Not to be confused with the same drop-down list) lists all the files at all. They also can change the DPI. If we know that all the files in the project are 300 x 300 DPI, then one can go to set the DPI for all files. To do this, highlight the row that says "All pages" with the triangle/arrow next to it (not the tab that says All pages), select the correct DPI, and click apply. You can also specify the DPI for groups of files with the same pixel size, and also for individual files.  Files that have been fixed disappear from the tab "Need Fixing". When the tab is completely empty, click OK. Upon clicking OK, the process of creating the project will be completed.
 
 At all stages of processing you have the ability to add / remove files from the project with the help of a pop-up menu, selected via a right click of the mouse in the preview window (the small thumbnails):
 
-![](https://github.com/scantailor/scantailor/wiki/images/Lenta_popup_menu-en.png)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Lenta_popup_menu-en.png)
 
 When you try to add a file with invalid DPI Scan Tailor will call the Fix DPI dialog. If you want to change the DPI for a file in the already created project call Fix DPI via the programm menu. The DPI settings which you specify are not written to the files - they are only stored in the Scan Tailor project file.
 
@@ -64,7 +76,7 @@ Processing of the scanned pages in Scan Tailor is like a factory conveyor. There
 
 Let's look at the main program window:
 
-![](https://github.com/scantailor/scantailor/wiki/images/Tailor_win.png)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Tailor_win.png)
 
 (1) List of stages,
 (2) Options for the current processing stage,
@@ -122,15 +134,15 @@ From the Help menu, you can only call the "About" dialog, which contains informa
 
 ## Processing stages
 
-[Fix Orientation](Fix-Orientation)
+[Fix Orientation](../Fix-Orientation)
 
-[Split Pages](Split-Pages)
+[Split Pages](../Split-Pages)
 
-[Deskew](Deskew) 
+[Deskew](../Deskew) 
 
-[Select Content](Select-Content)
+[Select Content](../Select-Content)
 
-[Page Layout](Page-Layout)
+[Page Layout](../Page-Layout)
 
 ## See also
 [Video Tutorial](http://vimeo.com/12524529)
