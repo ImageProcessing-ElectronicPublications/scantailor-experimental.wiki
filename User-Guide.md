@@ -30,7 +30,7 @@ If you have flatpak installed you can install [this](https://github.com/ImagePro
 flatpak install scantailor-experimental.flatpak
 ```
 
-If your distribution does not have Scan Tailor in its repositories (and the only distributions I know of are Alt Linux and Debian), then you have to [build it from source](../Building-from-Source-Code-on-Linux-and-Mac-OS-X). After assembly, you can run Scan Tailor via Alt + F2, using the command "scantailor" (without the quotes), or if you don't have a Gnome environment you can type the same command on the command line. On Mac OS X, it currently must be run from the terminal after building and installation.
+If your distribution does not have Scan Tailor in its repositories (and the only distributions I know of are Alt Linux and Debian), then you have to [build it from source](Building-from-Source-Code-on-Linux-and-Mac-OS-X). After assembly, you can run Scan Tailor via Alt + F2, using the command "scantailor" (without the quotes), or if you don't have a Gnome environment you can type the same command on the command line. On Mac OS X, it currently must be run from the terminal after building and installation.
 
 Once launched, the main program window looks like this:
 
@@ -40,7 +40,7 @@ In the central panel we see the items "New project ...", " Open Project ... "  a
 
 ## Create Project
 
-So, let's create our first project. First, we need the raw material - Scan Tailor requires the presence of at least one image file in the project. This source material can be scanned or photographed pages of a book or a magazine. Follow these [tips for scanning](../Tips-for-Scanning) to get the best results.
+So, let's create our first project. First, we need the raw material - Scan Tailor requires the presence of at least one image file in the project. This source material can be scanned or photographed pages of a book or a magazine. Follow these [tips for scanning](Tips-for-Scanning) to get the best results.
 
 Click on "New Project ..." - Opens dialog "Project Files".
 
@@ -134,15 +134,15 @@ From the Help menu, you can only call the "About" dialog, which contains informa
 
 ## Processing stages
 
-[Fix Orientation](../Fix-Orientation)
+[Fix Orientation](Fix-Orientation)
 
-[Split Pages](../Split-Pages)
+[Split Pages](Split-Pages)
 
-[Deskew](../Deskew) 
+[Deskew](Deskew) 
 
-[Select Content](../Select-Content)
+[Select Content](Select-Content)
 
-[Page Layout](../Page-Layout)
+[Page Layout](Page-Layout)
 
 ## See also
 [Video Tutorial](http://vimeo.com/12524529)
