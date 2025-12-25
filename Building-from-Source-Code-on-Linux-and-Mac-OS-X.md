@@ -1,49 +1,16 @@
 ## Building on Linux
 
-### Prerequisites
+If you want to build ScanTailor-Experimental for Linux you can read [this](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/blob/main/packaging/unix/README.md) instruction.
 
-All requisites should be available for your distribution. The most important are:
-* The basic program build tools. On Ubuntu and Debian these are available in the meta-package build-essential.  On other distributions, you may need to install the GNU C++ compiler separately.  The package is going to have c++ or g++ in its name.  If you can't find the equivalent of build-essential meta-package for your distribution, be sure to install the "make" utility as well.
-* CMake, the cross platform build system.
-* Qt version 4.4.0 or higher (but Qt version 5.x won't work). If you have KDE 4.1 or later installed then you will have the runtime libraries but you may have to install the header files and utilities. These are in the package libqt4-dev on Ubuntu and Debian.  Generally, developer packages have the -dev or -devel suffix.
-* Several more developer packages:
-
-These are the package names on Debian and Ubuntu, find the similar ones for your distribution. For Fedora, use "-devel" instead of "-dev" as suffix and drop the version numbers.
-
-Package    | Version  | Possible Package Names
------------|----------|-----------------------
-libjpeg    | any      | libjpeg62-dev <br/> Fedora: libjpeg-turbo-devel
-zlib       | any      | zlib1g-dev
-libpng     | any      | libpng12-dev
-libtiff    | any      | libtiff4-dev
-libboost   | >= 1.35  | libboost1.40-all-dev <br/> boost-libs <br/> (if that fails, try: libboost1.55-all-dev)
-libxrender | any      | libxrender-dev <br/> libXrender-devel
-
-
-### Configuration
-
-Open a console window and go to the directory that contains the scantailor sources.  From there, run the following (notice the dot at the end):
-<pre>cmake .</pre> 
-
-There will be lots of messages from cmake ending with:
-<pre>
-- Configuring done 
-- Generating done
-</pre>
-
-* If you have missing dependencies you will get an error message telling you what is missing. You can then search for the missing package and install it.
-* If you have a library and header files installed in a non-standard place then cmake will not find them. In that case you can run the interactive program '''ccmake''' which allows you to specify paths to libraries and header files.
-
-
-### Compilation and Installation
-
-<pre>
-make
-sudo make install
-</pre>
-
+If you want to build a flatpak file please use [this](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/blob/main/packaging/flatpak/README.md) instruction.
 
 ## Building on Mac OS X
+
+Building for Mac OS is quite difficult at that moment. Here is an [issue](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/issues/60) with discussion about current build process.
+
+Next is the original instruction.
+
+**WARNING!!! The next text is a copy of original ScanTailor Wiki so it's extremely outdated!**
 
 ### MacPorts
 
