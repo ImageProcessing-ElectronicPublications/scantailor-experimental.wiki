@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated**
+
 ## Dewarping 
 The dewarping grid for current processed page is shown on the same-name tab in the upper right corner of the central window. If dewarping mode is OFF then the grid is rectangular with straight lines:
 
