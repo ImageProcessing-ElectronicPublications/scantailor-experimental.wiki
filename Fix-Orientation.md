@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 At this stage it is possible to turn scans by multiples of 90 degrees. i.e., to correct sideways or upside-down scans. 
 
 This is a manual stage because the program does not know how to determine the correct orientation of scans - the user must do this. This also means that using batch processing at this stage is useless. (However, note that the images will be cached on the preview tape, which can be useful with large source files.)
