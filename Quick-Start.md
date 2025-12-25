@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 Try to press different buttons, drag all kinds of frames and lines. Thus you will understand their functions much better than when reading the explanations. 
 
 In short, there are six main stages of the process workflow in ScanTailor:
