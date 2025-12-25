@@ -1,3 +1,6 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
 
 ***
 
