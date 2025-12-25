@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 To get a good result with Scan Tailor, and minimise errors in the automatic processing, follow these rules when scanning:
 
 * Don’t scan in black and white mode - use grayscale, or, if necessary, colour.
