@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated**
+
 ### Picture Zones
 Picture zones are available in mixed output mode. These zones are shown on the tab in the upper right corner of the central window:
 
