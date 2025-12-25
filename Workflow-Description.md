@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 1. Open ScanTailor and select "New project" to start with a new set of images.
 
 2. Browse and select the directory with the images you want to process. Select the desired images, if necessary, set their correct resolution (DPI). 
