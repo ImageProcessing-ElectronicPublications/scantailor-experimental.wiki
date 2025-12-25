@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 This stage determines whether you want to divide the page(s).
 
 Control parameters at this stage looks like this:
