@@ -6,7 +6,7 @@ This stage determines whether you want to divide the page(s).
 
 Control parameters at this stage looks like this:
 
-![](https://github.com/scantailor/scantailor/wiki/images/Split_param_tab-en.png)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Split_param_tab-en.png)
 
 Type of division from left to right:
 
@@ -26,16 +26,16 @@ To increase the chances of correct automatic determination of the type of incisi
 Examples of good scans:
 
 
-![](https://github.com/scantailor/scantailor/wiki/images/Portrait.jpg)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Portrait.jpg)
 
 
-![](https://github.com/scantailor/scantailor/wiki/images/Raw_scan.jpg)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Raw_scan.jpg)
 
 
 Example of bad scan (pretreated scanner software):
 
 
-![](https://github.com/scantailor/scantailor/wiki/images/Preprocessed_scan.jpg)
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Preprocessed_scan.jpg)
 
 
 [Back to the user manual](User-Guide)
