@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 ![](https://github.com/scantailor/scantailor/wiki/images/Content_main_tab.jpeg)
 
 
