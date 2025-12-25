@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated**
+
 ## Despeckling
 
 On the Despeckling Tab you can see the results of cleaning up the image of dirty garbage (removing extra dots from the image). Despeckling can't be done in Color/Greyscale mode:
