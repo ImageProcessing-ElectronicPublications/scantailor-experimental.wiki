@@ -1,3 +1,7 @@
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
 The first main target should be a cleanup of existing code and issues, so we can target a v1.0.0 [branch](http://semver.org/)
 
 ### Organising the repository
