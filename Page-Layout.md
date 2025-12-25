@@ -1,4 +1,8 @@
-![](https://github.com/scantailor/scantailor/wiki/images/Maket_main_tab.png)
+**WARNING!!!**
+
+**This is a copy of original ScanTailor Wiki so it's extremely outdated** 
+
+![](https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/wiki/images/Maket_main_tab.png)
 
 At this stage you may adjust the margins added to the content area. There are two types of margins - hard and soft.
 Hard margin - is the space between the solid lines. This margins are set by user. You can move any solid line - external as well as internal, or set the margins size with their numerical values:
